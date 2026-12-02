@@ -122,3 +122,20 @@ OAXO v62 — selos, temas, privacidade e acessibilidade
 - Reforçado foco visível para teclado e respeito a `prefers-reduced-motion`.
 - Cache do service worker atualizado para v62.
 - Observação: leitores de tela e navegação por teclado dependem também da semântica dos controles e componentes existentes; não equivale a uma auditoria formal de acessibilidade WCAG.
+
+
+============================================================
+VERSAO 64 — RESPONSIVIDADE E PERSONALIZAR SOB DEMANDA
+============================================================
+
+Base: OAXO-v63-coracao-direita.zip.
+
+Alteracoes desta versao:
+1. Perfil > Personalizar meu OAXO: removido o atributo HTML "open" do elemento details. O painel passa a iniciar fechado e abre/fecha somente quando a pessoa toca/clica no resumo. Nenhuma preferencia ou registro e apagado.
+2. Responsividade global: regras para largura fluida, prevencao de overflow horizontal, imagens e controles limitados ao viewport, grades/formularios em uma coluna no celular, textos quebraveis e tabelas com rolagem local.
+3. Ajustes para telas compactas (incluindo largura aproximada de 320 px a 430 px), safe areas do iOS e campos com fonte de 16 px para evitar zoom automatico no Safari.
+4. Service worker atualizado para cache v64, garantindo que o navegador solicite os novos arquivos.
+
+Publicacao manual: substituir os arquivos do projeto pelos arquivos deste pacote, mantendo a estrutura na raiz. O pacote preserva os demais arquivos da v63.
+
+Validacoes realizadas nesta entrega: sintaxe JavaScript (node --check), JSON do manifest, integridade do ZIP. Nao foi possivel executar testes reais em aparelho iPhone/Android nem validar a conta Firebase do usuario.

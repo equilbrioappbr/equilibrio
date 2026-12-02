@@ -1,4 +1,4 @@
-const CACHE_NAME = 'oaxo-v63-coracao-perfil-direita';
+const CACHE_NAME = 'oaxo-v64-responsivo-personalizar-click';
 const APP_PREFIX = 'oaxo-';
 const CORE_FILES = ['./', './index.html', './app.js', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './pix-qrcode.png'];
 
