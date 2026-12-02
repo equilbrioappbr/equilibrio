@@ -102,3 +102,12 @@ ESCOPO E VALIDAÇÃO
 - Esta entrega é a primeira etapa visual da especificação; não representa a implementação de todas as dez áreas funcionais planejadas.
 - Foram preservados app.js, firestore.rules e os dados existentes; as funcionalidades financeiras preexistentes permanecem como base para as próximas etapas.
 - Validar sintaxe JavaScript, JSON do manifesto, integridade do ZIP e inspeção visual após publicação.
+
+OAXO v60 — Apoio Pix e correção de rolagem (02/12/2026)
+- Adicionada seção voluntária “Ajude o OAXO a evoluir” no perfil, com QR Code Pix, chave e-mail, botão para copiar chave e botão para copiar código Pix.
+- O QR Code incluído é o arquivo pix-qrcode.png e foi decodificado para conferir o conteúdo antes da inclusão.
+- O código copia e cola foi extraído diretamente do QR Code fornecido. Atenção: o texto copia e cola digitado pelo usuário era diferente do conteúdo codificado no QR (inclusive CRC); a versão utiliza o conteúdo do QR para manter correspondência.
+- Corrigidos os comandos de navegação que forçavam a rolagem para o topo nas áreas de Finanças, Alimentação e abas sociais. A função render() agora preserva a posição vertical durante atualizações do conteúdo.
+- Cache do service worker atualizado para oaxo-v60-apoio-scroll e QR incluído nos recursos centrais.
+- Validações: node --check app.js; JSON manifest válido; leitura do QR Code após exportação; integridade do ZIP.
+- Não foi feito deploy no GitHub Pages/Firebase nem teste visual em navegador/ambiente de produção.
