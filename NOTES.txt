@@ -82,3 +82,10 @@ Substituir index.html, app.js, sw.js e firestore.rules junto com os demais arqui
 
 VALIDAÇÃO
 Executar node --check app.js, validar manifest.json e testar login, ativação, expiração e sincronização em dois dispositivos/instâncias após publicar.
+
+
+Personalização de módulos (v56)
+- Finanças permanece sempre ativa.
+- Alimentação e Treinos podem ser ativados, testados por 7 dias e desativados pelo Perfil.
+- Durante o período de teste, a pessoa pode manter o módulo ativo ou desativá-lo antes do fim.
+- A desativação oculta o módulo, mas preserva os registros existentes.
