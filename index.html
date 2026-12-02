@@ -1021,14 +1021,17 @@ html[data-theme="light"] .brand .logo.oaxo-emblem{background:linear-gradient(145
 
 <style id="oaxo-v62-profile-badges-theme-accessibility">
 /* Perfil adaptável aos três modos de tema; os emblemas preservam as cores de identidade. */
-.account-profile-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;min-width:0;width:100%}
+.account-profile-heading{display:flex;align-items:center;gap:8px;min-width:0;width:100%}
 .account-name-line{display:flex;align-items:center;gap:7px;min-width:0;flex-wrap:wrap}
 .account-name-line h2{margin:0!important}
 .oaxo-profile-badge{display:inline-grid;place-items:center;width:27px;height:27px;flex:0 0 27px;border-radius:50%;filter:drop-shadow(0 1px 5px currentColor)}
 .oaxo-profile-badge svg{width:100%;height:100%;display:block;overflow:visible}
 .badge-owner{color:#e7b83d}.badge-influencer{color:#e94cba}.badge-beta{color:#19bd88}.badge-verified{color:#32aaff}
-.oaxo-support-trigger{width:34px;height:34px;flex:0 0 34px;border:0!important;background:transparent!important;color:#ed83a5!important;filter:drop-shadow(0 0 5px #ed83a544)}
-.oaxo-support-trigger svg{width:28px;height:28px;display:block;fill:none!important;stroke:currentColor;stroke-width:1.5}
+.account-hero-copy{flex:1 1 auto;min-width:0}
+.account-hero-actions{margin-left:auto;flex:0 0 auto;display:flex;align-items:center;justify-content:flex-end;gap:9px;padding-left:8px}
+.oaxo-support-trigger{width:27px;height:27px;flex:0 0 27px;display:grid;place-items:center;padding:0;border:0!important;border-radius:50%;background:transparent!important;color:#ed83a5!important;filter:drop-shadow(0 0 3px #ed83a533);cursor:pointer}
+.oaxo-support-trigger svg{width:17px;height:17px;display:block;fill:none!important;stroke:currentColor;stroke-width:1.7}
+.account-connected-dot{width:8px;height:8px;flex:0 0 8px;margin:0!important;align-self:center!important;border-radius:50%;background:#36c982;color:transparent!important;box-shadow:0 0 0 3px #36c98220,0 0 7px #36c98266;font-size:0!important}
 .account-hero-minimal{background:linear-gradient(125deg,#101419,#202630)!important;border:1px solid #3a4652!important;color:#f3f6fa!important}
 .account-hero-minimal .account-hero-copy p{color:#c4ccd5!important}.account-hero-minimal .account-hero-copy small{color:#aab5c2!important}
 .oaxo-support-popover{background:var(--card)!important;color:var(--text)!important;border:1px solid var(--line)!important;box-shadow:var(--shadow)!important}
@@ -1065,7 +1068,7 @@ html.oaxo-a11y-loose-spacing body{line-height:1.65!important;letter-spacing:.025
 html.oaxo-a11y-loose-spacing p,html.oaxo-a11y-loose-spacing li{line-height:1.8!important;margin-bottom:.65em}
 :where(button,a,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #39aee8!important;outline-offset:3px!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
-@media(max-width:520px){.account-profile-heading{gap:7px}.oaxo-support-trigger{width:32px;height:32px;flex-basis:32px}.oaxo-profile-badge{width:24px;height:24px;flex-basis:24px}}
+@media(max-width:520px){.account-profile-heading{gap:6px}.account-hero-actions{gap:7px;padding-left:4px}.oaxo-support-trigger{width:25px;height:25px;flex-basis:25px}.oaxo-support-trigger svg{width:16px;height:16px}.account-connected-dot{width:7px;height:7px;flex-basis:7px}.oaxo-profile-badge{width:24px;height:24px;flex-basis:24px}}
 </style>
 
 </body>
