@@ -1019,6 +1019,55 @@ html[data-theme="light"] .brand .logo.oaxo-emblem{background:linear-gradient(145
 @media(max-width:720px){.fin-charts-grid{grid-template-columns:1fr}.fin-chart-card{padding:15px}.fin-category-chart{justify-content:flex-start;gap:clamp(14px,6vw,28px)}.fin-donut{width:118px;height:118px;flex-basis:118px}.fin-chart-foot{flex-wrap:wrap}}
 </style>
 
+<style id="oaxo-v62-profile-badges-theme-accessibility">
+/* Perfil adaptável aos três modos de tema; os emblemas preservam as cores de identidade. */
+.account-profile-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;min-width:0;width:100%}
+.account-name-line{display:flex;align-items:center;gap:7px;min-width:0;flex-wrap:wrap}
+.account-name-line h2{margin:0!important}
+.oaxo-profile-badge{display:inline-grid;place-items:center;width:27px;height:27px;flex:0 0 27px;border-radius:50%;filter:drop-shadow(0 1px 5px currentColor)}
+.oaxo-profile-badge svg{width:100%;height:100%;display:block;overflow:visible}
+.badge-owner{color:#e7b83d}.badge-influencer{color:#e94cba}.badge-beta{color:#19bd88}.badge-verified{color:#32aaff}
+.oaxo-support-trigger{width:34px;height:34px;flex:0 0 34px;border:0!important;background:transparent!important;color:#ed83a5!important;filter:drop-shadow(0 0 5px #ed83a544)}
+.oaxo-support-trigger svg{width:28px;height:28px;display:block;fill:none!important;stroke:currentColor;stroke-width:1.5}
+.account-hero-minimal{background:linear-gradient(125deg,#101419,#202630)!important;border:1px solid #3a4652!important;color:#f3f6fa!important}
+.account-hero-minimal .account-hero-copy p{color:#c4ccd5!important}.account-hero-minimal .account-hero-copy small{color:#aab5c2!important}
+.oaxo-support-popover{background:var(--card)!important;color:var(--text)!important;border:1px solid var(--line)!important;box-shadow:var(--shadow)!important}
+.oaxo-support-popover h3,.oaxo-support-popover .oaxo-pix-actions>strong{color:var(--text)!important}
+.oaxo-support-popover>p,.oaxo-support-popover .oaxo-pix-key-label,.oaxo-support-popover .oaxo-pix-copy-status{color:var(--muted)!important}
+.oaxo-support-popover .oaxo-pix-panel{background:var(--bg)!important;border-color:var(--line)!important}
+.oaxo-support-popover .oaxo-pix-key{color:var(--text)!important}
+.oaxo-support-popover .oaxo-pix-buttons .btn{color:var(--text)!important;border-color:var(--line)!important;background:var(--card)!important}
+.oaxo-support-popover .oaxo-pix-buttons .btn.primary{background:var(--brand)!important;color:#fff!important}
+.oaxo-support-close{background:var(--bg)!important;color:var(--text)!important;border:1px solid var(--line)!important}
+html[data-theme="light"] .account-hero-minimal{background:linear-gradient(125deg,#fff,#edf1f5)!important;color:#171c23!important;border-color:#cbd3dc!important;box-shadow:0 5px 18px #1822300b!important}
+html[data-theme="light"] .account-hero-minimal .account-hero-copy p{color:#46515e!important}
+html[data-theme="light"] .account-hero-minimal .account-hero-copy small{color:#5d6875!important}
+html[data-theme="light"] .account-hero-minimal .account-connected-dot{color:#168653!important}
+html[data-theme="dark"] .account-hero-minimal{background:linear-gradient(125deg,#101419,#202630)!important;color:#f3f6fa!important}
+html[data-theme="light"] .oaxo-support-popover{background:#fff!important;color:#171c23!important;border-color:#cbd3dc!important}
+html[data-theme="light"] .oaxo-support-popover .oaxo-pix-panel{background:#f1f4f7!important;border-color:#d1d8e0!important}
+html[data-theme="light"] .oaxo-support-popover .oaxo-pix-key{color:#171c23!important}
+html[data-theme="light"] .oaxo-support-popover .oaxo-pix-buttons .btn{background:#fff!important;color:#202630!important;border-color:#bfc8d2!important}
+html[data-theme="light"] .oaxo-support-popover .oaxo-pix-buttons .btn.primary{background:#202630!important;color:#fff!important}
+.a11y-option{display:flex;align-items:flex-start;gap:11px;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.a11y-option>input{width:19px;height:19px;flex:0 0 19px;margin:2px 0 0;accent-color:#2397c5}
+.a11y-option>span{display:grid;gap:3px}.a11y-option strong{font-size:13px}.a11y-option small{font-size:11px;color:var(--muted);line-height:1.45}
+#a11yTextScale{width:100%;accent-color:#269ac4}
+html{font-size:calc(16px * var(--oaxo-a11y-scale,1))}
+body{zoom:var(--oaxo-a11y-scale,1)}
+html.oaxo-a11y-contrast body :where(p,small,label,span,button,a,input,select,textarea){text-shadow:none!important}
+html.oaxo-a11y-contrast :where(.card,.account-disclosure,.item,.notice,.account-hero,.oaxo-support-popover){border-width:2px!important}
+html[data-theme="light"].oaxo-a11y-contrast{--muted:#202832!important;--line:#596574!important}
+html[data-theme="dark"].oaxo-a11y-contrast{--muted:#e0e6ed!important;--line:#aab5c2!important}
+html.oaxo-a11y-reduced-motion *,html.oaxo-a11y-reduced-motion *::before,html.oaxo-a11y-reduced-motion *::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+html.oaxo-a11y-readable-font body,html.oaxo-a11y-readable-font button,html.oaxo-a11y-readable-font input,html.oaxo-a11y-readable-font select,html.oaxo-a11y-readable-font textarea{font-family:Arial,Helvetica,sans-serif!important;letter-spacing:.01em}
+html.oaxo-a11y-loose-spacing body{line-height:1.65!important;letter-spacing:.025em}
+html.oaxo-a11y-loose-spacing p,html.oaxo-a11y-loose-spacing li{line-height:1.8!important;margin-bottom:.65em}
+:where(button,a,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #39aee8!important;outline-offset:3px!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media(max-width:520px){.account-profile-heading{gap:7px}.oaxo-support-trigger{width:32px;height:32px;flex-basis:32px}.oaxo-profile-badge{width:24px;height:24px;flex-basis:24px}}
+</style>
+
 </body>
 </html>
 

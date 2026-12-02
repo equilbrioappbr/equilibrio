@@ -111,3 +111,14 @@ OAXO v60 — Apoio Pix e correção de rolagem (02/12/2026)
 - Cache do service worker atualizado para oaxo-v60-apoio-scroll e QR incluído nos recursos centrais.
 - Validações: node --check app.js; JSON manifest válido; leitura do QR Code após exportação; integridade do ZIP.
 - Não foi feito deploy no GitHub Pages/Firebase nem teste visual em navegador/ambiente de produção.
+
+OAXO v62 — selos, temas, privacidade e acessibilidade
+- Adicionada renderização vetorial de quatro selos institucionais: owner, influencer, beta e verified. A atribuição é lida do campo `badge` do documento de perfil; não existe controle de autoatribuição no perfil do usuário.
+- Reorganizado cabeçalho do perfil: selo ao lado do nome e coração de apoio na extremidade direita.
+- Coração redesenhado em SVG com acabamento metálico rosa.
+- Card de perfil e painel Pix adaptados aos temas claro e escuro; tema automático utiliza o tema efetivamente resolvido pelo sistema.
+- Renomeado “Dados e privacidade” para “Privacidade”; visibilidade pública/privada agora tem formulário próprio e grava no perfil Firestore.
+- Criada seção Acessibilidade com escala de texto, alto contraste, redução de movimento, fonte de alta legibilidade e espaçamento ampliado. Preferências são locais e individuais por UID.
+- Reforçado foco visível para teclado e respeito a `prefers-reduced-motion`.
+- Cache do service worker atualizado para v62.
+- Observação: leitores de tela e navegação por teclado dependem também da semântica dos controles e componentes existentes; não equivale a uma auditoria formal de acessibilidade WCAG.
