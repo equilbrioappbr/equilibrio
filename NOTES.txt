@@ -89,3 +89,16 @@ Personalização de módulos (v56)
 - Alimentação e Treinos podem ser ativados, testados por 7 dias e desativados pelo Perfil.
 - Durante o período de teste, a pessoa pode manter o módulo ativo ou desativá-lo antes do fim.
 - A desativação oculta o módulo, mas preserva os registros existentes.
+
+
+OAXO v.57 — Refinamento visual do Finanças
+- Mantida a estrutura funcional e os dados da versão v56.
+- Aplicada nova linguagem visual premium ao centro financeiro: superfícies grafite, detalhes prata e ciano, cards de indicadores, navegação responsiva e formulários refinados.
+- O layout foi ajustado para desktop e telas móveis.
+- Não foram realizadas migrações de dados nem alterações no modelo financeiro nesta etapa.
+- Cache do Service Worker atualizado para v57.
+
+ESCOPO E VALIDAÇÃO
+- Esta entrega é a primeira etapa visual da especificação; não representa a implementação de todas as dez áreas funcionais planejadas.
+- Foram preservados app.js, firestore.rules e os dados existentes; as funcionalidades financeiras preexistentes permanecem como base para as próximas etapas.
+- Validar sintaxe JavaScript, JSON do manifesto, integridade do ZIP e inspeção visual após publicação.
