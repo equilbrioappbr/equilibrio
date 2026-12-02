@@ -48,7 +48,7 @@
     let changed=false;
     for(const key of ['food','fitness']){
       const entry=modulePrefs.modules[key];
-      if(entry?.trialEndsAt&&Number(entry.trialEndsAt)<=Date.now()&&!entry.enabled){entry.trialEndsAt=null;entry.trialExpiredAt=Date.now();changed=true;}
+      if(entry?.trialEndsAt&&Number(entry.trialEndsAt)<=Date.now()&&!entry.enabled){entry.trialEndsAt=null;entry.trialExpiredAt=Date.now();entry.trialUsed=false;changed=true;}
     }
     if(changed)saveModulePrefs();
   };
