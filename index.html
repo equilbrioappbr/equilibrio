@@ -994,6 +994,21 @@ html[data-theme="light"] .brand .logo.oaxo-emblem{background:linear-gradient(145
 @media(prefers-reduced-motion:reduce){.finance-hub-nav a{transition:none!important}}
 </style>
 
+
+<style id="oaxo-finance-real-charts-v58">
+/* v58 — gráficos financeiros reais, calculados a partir dos lançamentos existentes */
+.fin-charts-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:14px;margin:22px 0 8px}
+.fin-chart-card{min-width:0;padding:18px;border:1px solid #303640;border-radius:13px;background:linear-gradient(145deg,#15191e,#0b0d10);color:#edf0f4}
+.fin-chart-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.fin-chart-heading small{font-size:9px;letter-spacing:.16em;color:#8d98a6}.fin-chart-heading h3{font-size:16px;margin:6px 0 0;color:#f2f4f7;font-weight:650}
+.fin-chart-key{display:flex;align-items:center;gap:7px;white-space:nowrap;font-size:9px;color:#aab2bd}.fin-chart-key i,.fin-legend-row i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#a8e66b}.fin-chart-key .expense-key{background:#75c9df}
+.fin-flow-chart{height:160px;display:flex;align-items:stretch;gap:clamp(8px,2vw,18px);padding:18px 8px 0;border-bottom:1px solid #343b45;background:repeating-linear-gradient(to bottom,transparent 0,transparent 38px,#ffffff09 39px,#ffffff09 40px)}
+.fin-chart-month{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px}.fin-chart-bars{height:122px;width:100%;display:flex;align-items:flex-end;justify-content:center;gap:4px}.fin-bar{display:block;width:min(25px,38%);min-height:3px;border-radius:5px 5px 1px 1px}.fin-bar.income{background:linear-gradient(180deg,#c1f28f,#79b94c);box-shadow:0 0 16px #a8e66b18}.fin-bar.expense{background:linear-gradient(180deg,#a1e1ef,#4e9eaf)}.fin-chart-month small{font-size:10px;color:#8e98a5;text-transform:capitalize}
+.fin-chart-foot{display:flex;justify-content:space-between;gap:10px;margin-top:14px;font-size:10px;color:#8e98a5}.fin-chart-foot strong{font-size:11px;color:#e8edf2}
+.fin-category-chart{display:flex;align-items:center;justify-content:center;gap:20px;min-height:160px;padding-top:8px}.fin-donut{width:132px;height:132px;flex:0 0 132px;border-radius:50%;display:grid;place-items:center;position:relative}.fin-donut:after{content:"";position:absolute;inset:17px;border-radius:50%;background:#101317;border:1px solid #303640}.fin-donut>div{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;max-width:95px}.fin-donut strong{font-size:14px;color:#f4f6f8;white-space:nowrap}.fin-donut small{font-size:9px;color:#8e98a5;margin-top:3px}.fin-legend{flex:1;min-width:0;display:grid;gap:10px}.fin-legend-row{display:grid;grid-template-columns:8px minmax(0,1fr) auto;align-items:center;gap:7px;font-size:10px;color:#aeb7c2}.fin-legend-row i{background:var(--legend)}.fin-legend-row span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.fin-legend-row strong{font-size:10px;color:#e5e9ee;white-space:nowrap}
+.account-hero-copy .verified-name{margin-top:0!important}
+@media(max-width:720px){.fin-charts-grid{grid-template-columns:1fr}.fin-chart-card{padding:15px}.fin-category-chart{justify-content:flex-start;gap:clamp(14px,6vw,28px)}.fin-donut{width:118px;height:118px;flex-basis:118px}.fin-chart-foot{flex-wrap:wrap}}
+</style>
+
 </body>
 </html>
 
