@@ -1,4 +1,4 @@
-const CACHE_NAME = 'oaxo-v58-financas-graficos';
+const CACHE_NAME = 'oaxo-v59-contas-historico';
 const APP_PREFIX = 'oaxo-';
 const CORE_FILES = ['./', './index.html', './app.js', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
