@@ -1,12 +1,12 @@
-// PREENCHA com as chaves do projeto Firebase já utilizado pela OAXO.
-// Firebase Console > Configurações do projeto > Seus apps > SDK setup.
+
 export const firebaseConfig = {
-  apiKey: "COLE_SUA_API_KEY",
-  authDomain: "SEU_PROJETO.firebaseapp.com",
-  projectId: "SEU_PROJECT_ID",
-  storageBucket: "SEU_PROJETO.appspot.com",
-  messagingSenderId: "SEU_SENDER_ID",
-  appId: "SEU_APP_ID"
+  apiKey: "AIzaSyAt1mPBPHhkJ1cR1OXWniPgOrBls2y7FhE",
+  authDomain: "equilibrio-app-71155.firebaseapp.com",
+  projectId: "equilibrio-app-71155",
+  storageBucket: "equilibrio-app-71155.firebasestorage.app",
+  messagingSenderId: "95057189834",
+  appId: "1:95057189834:web:0c590ef31aa640494f8d33",
+  measurementId: "G-52QDD75N3Z"
 };
-// UID do proprietário/admin, obtido após criar/entrar na conta e consultar Authentication.
+
 export const ADMIN_UID = "PREENCHER_COM_UID_REAL_DO_ADMIN";
