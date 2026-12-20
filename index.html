@@ -1,114 +1,21 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0b0b0d">
-<meta name="description" content="OAXO — serviços e produtos digitais em um só lugar.">
-<link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<title>OAXO — Serviços e produtos digitais</title>
-<link rel="stylesheet" href="./styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0d"><meta name="description" content="OAXO — serviços e produtos digitais em um só lugar.">
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>OAXO — Serviços e produtos digitais</title><link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-<header class="topbar">
-  <a class="brand" href="#inicio" aria-label="OAXO início">OAXO<span>.</span></a>
-  <nav>
-    <a href="#como-funciona">Como funciona</a>
-    <a href="#solucoes">Soluções</a>
-  </nav>
-  <button id="openAuth" class="btn btn-primary">Entrar / Criar conta</button>
-</header>
-
+<header class="topbar"><a class="brand" href="#inicio" aria-label="OAXO início">OAXO<span>.</span></a><nav><a href="#como-funciona">Como funciona</a><a href="#solucoes">Soluções</a></nav><button id="openAuth" class="btn btn-primary">Entrar / Criar conta</button></header>
 <main id="inicio">
-  <section class="hero">
-    <div class="eyebrow">PLATAFORMA DIGITAL</div>
-    <h1>Soluções práticas.<br><span>Mais simples com OAXO.</span></h1>
-    <p>Encontre serviços e produtos digitais para resolver tarefas reais, com contratação e acompanhamento em um só lugar.</p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="#solucoes">Conhecer soluções</a>
-      <a class="text-link" href="#como-funciona">Entenda como funciona ↗</a>
-    </div>
-    <div class="hero-note">Uma plataforma em evolução, começando com atendimento direto e personalizado.</div>
-  </section>
-
-  <section id="como-funciona" class="section">
-    <div class="eyebrow">SIMPLES E DIRETO</div>
-    <h2>Do que você precisa<br>até a entrega.</h2>
-    <div class="steps">
-      <article><b>01</b><h3>Explore</h3><p>Conheça as soluções disponíveis sem precisar criar uma conta.</p></article>
-      <article><b>02</b><h3>Solicite</h3><p>Entre ou crie sua conta para registrar um pedido.</p></article>
-      <article><b>03</b><h3>Acompanhe</h3><p>Consulte o andamento e as informações da sua solicitação na área do cliente.</p></article>
-    </div>
-  </section>
-
-  <section id="solucoes" class="section solutions">
-    <div class="eyebrow">CATÁLOGO</div>
-    <h2>Soluções disponíveis</h2>
-    <p class="muted">Conheça as primeiras opções da OAXO. Novas soluções serão adicionadas gradualmente.</p>
-    <div id="publicCatalog" class="catalog">
-      <div class="loading">Carregando catálogo…</div>
-    </div>
-  </section>
-
-  <section class="closing">
-    <div>
-      <div class="eyebrow">OAXO</div>
-      <h2>Comece pelo que<br>precisa resolver.</h2>
-      <p>Crie sua conta para solicitar uma solução e acompanhar seu pedido.</p>
-    </div>
-    <button class="btn btn-primary" id="openAuth2">Entrar / Criar conta</button>
-  </section>
+<section class="hero"><div class="eyebrow">PLATAFORMA DIGITAL</div><h1>Soluções práticas.<br><span>Mais simples com OAXO.</span></h1><p>Encontre serviços e produtos digitais para resolver tarefas reais, com contratação e acompanhamento em um só lugar.</p><div class="hero-actions"><a class="btn btn-primary" href="#solucoes">Conhecer soluções</a><a class="text-link" href="#como-funciona">Entenda como funciona ↗</a></div><div class="hero-note">Uma plataforma em evolução, começando com atendimento direto e personalizado.</div></section>
+<section id="como-funciona" class="section"><div class="eyebrow">SIMPLES E DIRETO</div><h2>Do que você precisa<br>até a entrega.</h2><div class="steps"><article><b>01</b><h3>Explore</h3><p>Conheça as soluções disponíveis sem precisar criar uma conta.</p></article><article><b>02</b><h3>Solicite</h3><p>Entre ou crie sua conta para registrar um pedido.</p></article><article><b>03</b><h3>Acompanhe</h3><p>Consulte o andamento e as informações da sua solicitação na área do cliente.</p></article></div></section>
+<section id="solucoes" class="section solutions"><div class="eyebrow">CATÁLOGO</div><h2>Soluções disponíveis</h2><p class="muted">Conheça as primeiras opções da OAXO. Novas soluções serão adicionadas gradualmente.</p><div id="publicCatalog" class="catalog"><div class="loading">Carregando catálogo…</div></div></section>
+<section class="closing"><div><div class="eyebrow">OAXO</div><h2>Comece pelo que<br>precisa resolver.</h2><p>Crie sua conta para solicitar uma solução e acompanhar seu pedido.</p></div><button class="btn btn-primary" id="openAuth2">Entrar / Criar conta</button></section>
 </main>
-
-<footer>
-  <span class="brand">OAXO<span>.</span></span>
-  <small>© <span id="year"></span> OAXO. Plataforma independente de serviços e produtos digitais.</small>
-</footer>
-
-<div id="authModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="authTitle">
-  <div class="modal-card">
-    <button class="close" id="closeAuth" aria-label="Fechar">×</button>
-    <div class="eyebrow">SUA CONTA</div>
-    <h2 id="authTitle">Acesse a OAXO</h2>
-    <p class="muted">Entre ou crie sua conta para continuar.</p>
-    <div class="tabs">
-      <button class="tab active" data-mode="login">Entrar</button>
-      <button class="tab" data-mode="signup">Criar conta</button>
-    </div>
-    <form id="authForm">
-      <label id="nameWrap" class="hidden">Nome<input id="authName" autocomplete="name"></label>
-      <label>E-mail<input id="authEmail" type="email" required autocomplete="email"></label>
-      <label>Senha<input id="authPassword" type="password" minlength="6" required autocomplete="current-password"></label>
-      <button class="btn btn-primary full" type="submit" id="authSubmit">Entrar</button>
-    </form>
-    <button id="resetPassword" class="text-link reset">Esqueci minha senha</button>
-    <button id="googleLogin" class="btn btn-outline full">Continuar com Google</button>
-    <p id="authMessage" class="message" aria-live="polite"></p>
-  </div>
-</div>
-
-<div id="appShell" class="app-shell hidden">
-  <header class="appbar">
-    <a class="brand" href="/" aria-label="Voltar à página inicial">OAXO<span>.</span></a>
-    <div>
-      <span id="userEmail"></span>
-      <button id="logout" class="btn btn-small btn-outline">Sair</button>
-    </div>
-  </header>
-  <div class="app-layout">
-    <aside>
-      <button data-view="home" class="side-link active">Visão geral</button>
-      <button data-view="catalog" class="side-link">Explorar soluções</button>
-      <button data-view="orders" class="side-link">Meus pedidos</button>
-      <button data-view="account" class="side-link">Minha conta</button>
-      <button data-view="admin" id="adminNav" class="side-link hidden">Administração</button>
-    </aside>
-    <section id="appView" class="app-view"></section>
-  </div>
-</div>
-
-<script type="module" src="./app.js"></script>
-</body>
-</html>
+<footer><span class="brand">OAXO<span>.</span></span><small>© <span id="year"></span> OAXO. Plataforma independente de serviços e produtos digitais.</small></footer>
+<div id="authModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="authTitle"><div class="modal-card"><button class="close" id="closeAuth" aria-label="Fechar">×</button><div class="eyebrow">SUA CONTA</div><h2 id="authTitle">Acesse a OAXO</h2><p class="muted">Entre ou crie sua conta para continuar.</p><div class="tabs"><button class="tab active" data-mode="login">Entrar</button><button class="tab" data-mode="signup">Criar conta</button></div><form id="authForm"><label id="nameWrap" class="hidden">Nome<input id="authName" autocomplete="name"></label><label>E-mail<input id="authEmail" type="email" required autocomplete="email"></label><label>Senha<input id="authPassword" type="password" minlength="6" required autocomplete="current-password"></label><button class="btn btn-primary full" type="submit" id="authSubmit">Entrar</button></form><button id="resetPassword" class="text-link reset">Esqueci minha senha</button><button id="googleLogin" class="btn btn-outline full">Continuar com Google</button><p id="authMessage" class="message" aria-live="polite"></p></div></div>
+<div id="appShell" class="app-shell hidden"><header class="appbar"><a class="brand" href="/#inicio" aria-label="Voltar à página inicial">OAXO<span>.</span></a><div><span id="userEmail"></span> <button id="logout" class="btn btn-small btn-outline">Sair</button></div></header><div class="app-layout"><aside><button data-view="home" class="side-link active">Visão geral</button><button data-view="catalog" class="side-link">Explorar soluções</button><button data-view="orders" class="side-link">Meus pedidos</button><button data-view="account" class="side-link">Minha conta</button><button data-view="admin" id="adminNav" class="side-link hidden">Administração</button></aside><section id="appView" class="app-view"></section></div></div>
+<script type="module" src="app.js"></script>
+</body></html>

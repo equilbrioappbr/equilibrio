@@ -3,7 +3,7 @@ service cloud.firestore {
   match /databases/{database}/documents {
     function signedIn(){ return request.auth != null; }
     // SUBSTITUIR pelo UID real do proprietário antes de publicar.
-    function isAdmin(){ return signedIn() && request.auth.uid == 'GigPRF8eyzexOoJjt12BbeKuniv1'; }
+    function isAdmin(){ return signedIn() && request.auth.uid == 'PREENCHER_UID_ADMIN'; }
     match /catalog/{itemId} {
       allow read: if resource.data.active == true || isAdmin();
       allow create, update, delete: if isAdmin();

@@ -1,0 +1,59 @@
+OAXO MARKETPLACE — PACOTE DE IMPLEMENTAÇÃO V1
+============================================
+
+CONTEÚDO
+- index.html / styles.css / app.js: vitrine pública e aplicação autenticada.
+- firebase-config.js: configuração do Firebase (placeholders a preencher).
+- firestore.rules: regras iniciais de catálogo e pedidos.
+- manifest.json / sw.js: PWA e cache básico.
+- icon-192.png / icon-512.png / apple-touch-icon.png: ícones preservados da v64.
+- LEGADO-V64/: cópia integral dos arquivos originais da versão v64.
+
+IMPORTANTE — ESTADO DESTA ENTREGA
+Este é um pacote de implementação inicial, não uma implantação pronta em produção.
+A vitrine, autenticação por e-mail/senha e Google, catálogo, criação e leitura de pedidos
+estão implementados no código. A conexão real depende de preencher firebase-config.js.
+As regras Firestore precisam receber o UID real do administrador e ser testadas no
+Firebase Emulator ou em projeto de homologação antes de produção.
+Não há gateway Pix, confirmação automática de pagamento, upload/entrega privada de
+arquivos nem painel completo de gestão de pagamentos nesta versão. O pagamento manual
+precisa ser combinado e confirmado fora do sistema, sem marcar pedido como pago pelo cliente.
+
+INSTALAÇÃO MANUAL
+1. Faça uma cópia de segurança do site atual. Não substitua a produção ainda.
+2. Crie um ambiente de homologação no mesmo projeto Firebase (ou projeto separado).
+3. Em Authentication, habilite E-mail/senha e Google; configure domínios autorizados.
+4. Copie a configuração do app Web Firebase para firebase-config.js.
+5. Crie uma conta de proprietário, copie o UID em Authentication e substitua
+   PREENCHER_COM_UID_REAL_DO_ADMIN em firebase-config.js e PREENCHER_UID_ADMIN
+   em firestore.rules pelo mesmo UID.
+6. Publique as regras em homologação e valide isolamento entre duas contas.
+7. Envie os arquivos da raiz para GitHub Pages, mantendo-os no mesmo diretório.
+8. Teste primeiro a URL de homologação; só depois avalie a troca da produção.
+
+TESTES RECOMENDADOS ANTES DE PRODUÇÃO
+[ ] Login, cadastro, Google, logout e recuperação de senha.
+[ ] Catálogo público e catálogo autenticado.
+[ ] Cliente A não consegue ler pedidos do Cliente B.
+[ ] Cliente não consegue criar pedido em nome de outro UID.
+[ ] Cliente não consegue alterar status/preço de pedido após criação.
+[ ] Somente UID admin publica/edita catálogo.
+[ ] Testes em 320, 375, 430, 768, 1024 e 1440 px.
+[ ] iOS Safari e Android Chrome; instalação PWA e atualização do SW.
+[ ] Navegação por teclado, foco, leitor de tela e estados de erro.
+[ ] Verificar índices Firestore e logs de regras.
+
+LIMITAÇÕES TÉCNICAS CONHECIDAS
+- Não foram executados testes reais contra seu Firebase, pois as credenciais não estão
+  incluídas no pacote.
+- Não foi possível validar fluxo de cobrança, Pix, anexos ou entrega privada.
+- A consulta de pedidos usa índice composto customerUid + createdAt; o Firebase pode
+  solicitar criação do índice ao primeiro uso.
+- O cache do service worker é básico; revise estratégia de atualização antes do go-live.
+- As regras são uma base restritiva, mas exigem revisão/testes de segurança antes de produção.
+- Os módulos sociais, nutrição e treino da v64 permanecem arquivados em LEGADO-V64,
+  não fazem parte desta experiência nova.
+
+PALETA
+Mantida conforme v64: #0b0b0d, #050505, #171a20, #202630, #111317,
+#f4f5f7, #ffffff, #62e8ff e #8bdef0.
