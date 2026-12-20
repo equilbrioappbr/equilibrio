@@ -9,4 +9,4 @@ export const firebaseConfig = {
   measurementId: "G-52QDD75N3Z"
 };
 
-export const ADMIN_UID = "PREENCHER_COM_UID_REAL_DO_ADMIN";
+export const ADMIN_UID = export const ADMIN_UID = "GigPRF8eyzexOoJjt12BbeKuniv1";
